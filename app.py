@@ -5,7 +5,7 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification, Auto
 
 st.set_page_config(page_title="Trust-Aware RAG", layout="wide")
 
-GEN_MODEL = "google/flan-t5-base"
+GEN_MODEL = "google/flan-t5-small"
 EMB_MODEL = "all-MiniLM-L6-v2"
 DET_DIR = "VardaanMaheshwari/rag-poison-detector"
 TOP_K     = 6
